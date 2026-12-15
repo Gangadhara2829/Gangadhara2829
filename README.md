@@ -213,13 +213,7 @@ Predictive analytics platform for oilseed crop economics and profitability simul
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Gangadhara2829&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="90%"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gangadhara2829&bg_color=020617&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/Gangadhara2829/Gangadhara2829/output/github-contribution-grid-snake-dark.svg" width="100%" />
